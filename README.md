@@ -36,6 +36,15 @@ Work in this repository will include:
   [Published workbook](https://public.tableau.com/app/profile/hugh.findlay/viz/Flex9_Card_Growth_Findlay_Hugh_Public/ExploratoryDashboard).
   Next time I would compare more possible pilot groups.
 
+- **Flex 12 — Brand Standard Application in Tableau.** November 25, 2026.
+  Should IMDb pilot an ad package for family-friendly films based on how their average votes per movie compare with R-rated films?
+
+  [Published Tableau workbook](https://public.tableau.com/app/profile/mis304hwf/viz/DataPlusMovies2000-2023_17956758594900/ExploreIMDbMovies)
+
+  **One thing I’d change.** I would check the phone layout as soon as I added the dashboard navigation buttons.
+
+  **AI use.** I used OpenAI Codex to help verify the title-level vote calculation, build and rebrand the Tableau dashboards, review the workbook against the rubric, and draft the Design Overview and this entry.
+
 **November 17, 2026 · Product Pitch with Generative AI in Adobe Express**
 
 I’m asking Jordan Ellis, VP of Card Growth at Bear Down Bank, to approve a four-week Wildcat Rewards pilot for 68 eligible Texas customers before expanding the mailing.
@@ -47,16 +56,6 @@ I’m asking Jordan Ellis, VP of Card Growth at Bear Down Bank, to approve a fou
 **AI use.** On November 17, 2026, I used OpenAI Codex (GPT-6) to draft and revise copy and layouts on slides 1–7, draw the Faceted F accent, format the charts from my Flex 10 and Flex 9 results (slides 4–5), build the timeline (slide 6), work through Jordan’s objection, check the rubric, and draft this entry. I also used OpenAI ImageGen in Codex (model version not displayed) to explore three logo concepts; the final F is a separate geometric drawing.
 
 **Training completed.** November 17, 2026.
-
-**November 25, 2026 · Brand Standard Application in Tableau**
-
-Should IMDb pilot an ad package for family-friendly films based on how their average votes per movie compare with R-rated films?
-
-[Published Tableau workbook](https://public.tableau.com/app/profile/mis304hwf/viz/DataPlusMovies2000-2023_17956758594900/ExploreIMDbMovies)
-
-**One thing I’d change.** I would check the phone layout as soon as I added the dashboard navigation buttons.
-
-**AI use.** I used OpenAI Codex to help verify the title-level vote calculation, build and rebrand the Tableau dashboards, review the workbook against the rubric, and draft the Design Overview and this entry.
 
 ## Author
 
