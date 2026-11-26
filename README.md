@@ -48,6 +48,16 @@ I’m asking Jordan Ellis, VP of Card Growth at Bear Down Bank, to approve a fou
 
 **Training completed.** November 17, 2026.
 
+**November 25, 2026 · Brand Standard Application in Tableau**
+
+Should IMDb pilot an ad package for family-friendly films based on how their average votes per movie compare with R-rated films?
+
+[Published Tableau workbook](https://public.tableau.com/app/profile/mis304hwf/viz/DataPlusMovies2000-2023_17956758594900/ExploreIMDbMovies)
+
+**One thing I’d change.** I would check the phone layout as soon as I added the dashboard navigation buttons.
+
+**AI use.** I used OpenAI Codex to help verify the title-level vote calculation, build and rebrand the Tableau dashboards, review the workbook against the rubric, and draft the Design Overview and this entry.
+
 ## Author
 
 **Hugh Findlay** — B.S. candidate, Eller College of Management, University of Arizona
